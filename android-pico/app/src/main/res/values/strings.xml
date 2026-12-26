@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PICO</string>
+    <string name="accessibility_service_label">PICO Companion Assistance</string>
+    <string name="accessibility_service_description">Helps you understand what is on your screen and perform actions you ask for, such as tapping buttons or reading visible text. PICO never inspects passwords or banking screens and only acts when you authorize it.</string>
+    <string name="notification_listener_label">PICO Message Read-Aloud</string>
+    <string name="dedication_line">Dedicated to Liberty</string>
+    <string name="creator_credit">Created by David Luidel Jason</string>
+    <string name="ai_credit">AI development assistance: Gemini</string>
+</resources>

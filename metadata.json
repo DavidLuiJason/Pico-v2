@@ -1,0 +1,6 @@
+{
+  "name": "PICO — Personal Intelligent Companion Operator",
+  "description": "An accessible, local-first smartphone companion operator dedicated to Liberty, built with a native Android Kotlin architecture and Gemini assistance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
